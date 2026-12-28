@@ -88,8 +88,6 @@ The full list: [creonix.pl/dayslot](https://creonix.pl/dayslot/)
 * Questions and bug reports: the [support forum](https://wordpress.org/support/plugin/dayslot/) of this plugin.
 * Source code: every JavaScript and CSS file is included as readable source next to its minified copy (`*.min.js` / `*.min.css`, made with terser and csso).
 
-Dayslot is made by a small balloon and party shop in Kraków for its own deliveries, so every feature comes from real orders, real couriers and real busy Saturdays.
-
 == Installation ==
 
 1. In your WordPress admin go to **Plugins → Add New Plugin**, search for **Dayslot**, click **Install Now** and **Activate**. (Or upload the zip under Plugins → Add New Plugin → Upload Plugin.)
